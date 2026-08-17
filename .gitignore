@@ -1,0 +1,22 @@
+# NADA de lo que ella produzca sale hacia GitHub. Las plantillas .EJEMPLO sí
+# viajan; sus copias con datos reales de la empresa, no. Un "Commit" distraído
+# en GitHub Desktop no puede publicar datos de venta, inventario ni clientes.
+#
+# Se protege por CARPETA, no por extensión: con `casos/*.md` un `casos/anexo.xlsx`
+# se subía igual, y un adjunto es justo donde viajan los datos crudos.
+
+memoria/*
+!memoria/*.EJEMPLO.md
+
+bitacora/*
+!bitacora/.gitkeep
+
+casos/*
+!casos/.gitkeep
+
+config.json
+bloques.csv
+
+node_modules/
+.DS_Store
+Thumbs.db

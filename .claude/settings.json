@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node scripts/memoria.mjs",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

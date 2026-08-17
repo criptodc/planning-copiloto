@@ -1,0 +1,5 @@
+# Los datos de la empresa NO se versionan. Solo viajan los de ejemplo.
+*
+!.gitignore
+!EJEMPLOS.md
+!ejemplo-*.csv

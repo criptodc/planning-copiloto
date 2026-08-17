@@ -1,0 +1,18 @@
+Pais,Familia,SKU,Inventario,Demanda,Transito
+Guatemala,Frijol,FRJ-001,11000,12000,500
+Guatemala,Frijol,FRJ-002,7500,8000,0
+Guatemala,Salsa,SAL-010,1800,5200,0
+Guatemala,Nectar,NEC-020,9000,9200,0
+Guatemala,Chile,CHL-031,400,,0
+El Salvador,Frijol,FRJ-001,5800,6300,0
+El Salvador,Salsa,SAL-010,2000,3000,0
+Honduras,Frijol,FRJ-001,4200,4300,0
+Honduras,Salsa,SAL-010,12800,5800,0
+Honduras,Salsa,SAL-011,7900,3100,0
+Nicaragua,Frijol,FRJ-002,2600,2700,0
+Costa Rica,Nectar,NEC-020,8800,5300,0
+Costa Rica,Chile,CHL-030,1900,2000,0
+Panama,Nectar,NEC-021,1400,3200,1900
+Belice,Frijol,FRJ-001,900,950,0
+Mexico,Chile,CHL-030,7200,7400,0
+Estados Unidos,Frijol,FRJ-003,3900,4000,0

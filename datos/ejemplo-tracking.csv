@@ -1,0 +1,17 @@
+Pais,Familia,SKU,Descripcion,Venta,Plan
+Guatemala,Frijol,FRJ-001,Frijol Negro 24x400g,12450,11800
+Guatemala,Frijol,FRJ-002,Frijol Rojo 24x400g,8200,8000
+Guatemala,Salsa,SAL-010,Salsa de Tomate 12x210g,5100,5400
+Guatemala,Nectar,NEC-020,Nectar de Durazno 12x1L,9800,9000
+El Salvador,Frijol,FRJ-001,Frijol Negro 24x400g,6200,6500
+El Salvador,Salsa,SAL-010,Salsa de Tomate 12x210g,3100,3000
+Honduras,Frijol,FRJ-001,Frijol Negro 24x400g,4100,4400
+Honduras,Salsa,SAL-010,Salsa de Tomate 12x210g,1900,5800
+Honduras,Salsa,SAL-011,Salsa Picante 12x210g,1200,3100
+Nicaragua,Frijol,FRJ-002,Frijol Rojo 24x400g,2800,2700
+Costa Rica,Nectar,NEC-020,Nectar de Durazno 12x1L,5400,5200
+Costa Rica,Chile,CHL-030,Chile Jalapeno 24x220g,1800,2000
+Panama,Nectar,NEC-021,Nectar de Mango 12x1L,3300,3100
+Belice,Frijol,FRJ-001,Frijol Negro 24x400g,900,950
+Mexico,Chile,CHL-030,Chile Jalapeno 24x220g,7600,7100
+Estados Unidos,Frijol,FRJ-003,Frijol Volteado 24x400g,4200,3800

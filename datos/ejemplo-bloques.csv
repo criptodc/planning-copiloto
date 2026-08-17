@@ -1,0 +1,13 @@
+Bloque,Area,Familia,Mes,Monto,Supuesto,Fecha
+Promo 2x1 en supermercados,Ventas,Salsa,2026-09,4200,"Se ejecuta en las 3 cadenas grandes desde el 1 de septiembre",2026-08-12
+Activacion en punto de venta,Mercadeo,Salsa,2026-09,2600,"Presupuesto aprobado, 40 tiendas con impulsadora",2026-08-12
+Lanzamiento Nectar Mango 1.5L,Mercadeo,Nectar,2026-09,3100,"Producto disponible en planta el 20 de agosto",2026-08-13
+Cliente nuevo mayorista Honduras,Ventas,Frijol,2026-10,1800,"Contrato firmado, primer pedido en octubre",2026-08-14
+Fin de temporada escolar,Ventas,Chile,2026-10,-900,"Cae la demanda institucional como todos los anios",2026-08-14
+Alza de precio 8% en frijol,Finanzas,Frijol,2026-09,-2400,"Elasticidad -0.6 medida en el alza de 2025",2026-08-13
+Quiebre de salsa picante Honduras,Operaciones,Salsa,2026-08,-1600,"La produccion no cubre agosto, el pedido se atrasa",2026-08-15
+Recuperacion del backlog de salsa,Operaciones,Salsa,2026-11,1600,"Se factura lo atrasado cuando entra la linea nueva",2026-08-15
+Segunda linea de llenado frijol,Operaciones,Frijol,2026-11,3400,"Arranca en noviembre al 70% de capacidad",2026-08-15
+Feria navidena de nectares,Mercadeo,Nectar,2026-11,2900,"Exhibiciones en 40 puntos, repite el volumen de 2025",2026-08-13
+Descontinuacion Nectar Durazno 330,Ventas,Nectar,2026-10,-1200,"Salida de SKU por sobre-inventario en Panama",2026-08-14
+Arancel de importacion de chile,Finanzas,Chile,2026-11,-700,"Traslado de 5% al precio de lista desde noviembre",2026-08-13
